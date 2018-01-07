@@ -1,3 +1,4 @@
+![logo](https://raw.github.com/1N0T/images/master/global/1N0T.png)
 # Como subir un proyecto ya existente a GITHUB.
 A menudo nos encontramos que hemos estando trabajando en una prueba de concepto, que pensábamos que no iba a llegar a nada interesante, pero de forma milagrosa, tras haber dedicado seguramente más horas de las que creemos, pensamos que podría resultar de interés para alguien más.
 
