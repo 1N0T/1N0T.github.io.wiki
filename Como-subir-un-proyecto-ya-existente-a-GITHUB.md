@@ -53,4 +53,4 @@ A menudo nos encontramos que hemos estando trabajando en una prueba de concepto,
     `git push -u origin master`
 
 
-
+[Aquí](https://git-scm.com/book/es/v1/) tenemos una traducción al castellano, del libro **Pro Git**, y que podemos leer online de forma gratuita. 
