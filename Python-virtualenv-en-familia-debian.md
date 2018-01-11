@@ -1,0 +1,18 @@
+![logo](https://raw.github.com/1N0T/images/master/global/1N0T.png)
+# Python virtualenv en familia debian.
+Para evitar el conflicto entre diferentes versiones de librerías necesarias para nuestros proyectos python, utilizaremos **virtualenv**. Para instalarlo, tenemos que seguir los siguientes pasos:
+
+    sudo -H pip install virtualenv
+    virtualenv flaskCRUD
+    cd flaskCRUD
+    source bin/activate
+
+A partir de este momento ya estamos en un entorno python aislado. Lo reconoceremos porque nos aparecerá algo como **(flaskCRUD)** al principio del prompt de la línea de comandos.
+
+Podemos instalar nuevos paquetes, que se copiarán dentro de nuestro directorio, sin afectar a la instalación python del sistema.
+
+    pip install flask
+
+Para regresar a la situación normal, desactivaremos el entorno virtual con:
+
+    deactivate 
