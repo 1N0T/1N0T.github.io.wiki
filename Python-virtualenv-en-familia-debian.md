@@ -3,11 +3,14 @@
 Para evitar el conflicto entre diferentes versiones de librerías necesarias para nuestros proyectos python, utilizaremos **virtualenv**. Para instalarlo, tenemos que seguir los siguientes pasos:
 
     sudo -H pip install virtualenv
+
+Para crear un entorno virtual separado, realizaremos lo siguiente:
+
     virtualenv flaskCRUD
     cd flaskCRUD
     source bin/activate
 
-A partir de este momento ya estamos en un entorno python aislado. Lo reconoceremos porque nos aparecerá algo como **(flaskCRUD)** al principio del prompt de la línea de comandos.
+A partir de este momento ya estamos en un entorno python aislado. Lo reconoceremos porque nos aparecerá, en nuestro caso, algo como **(flaskCRUD)** al principio del prompt de la línea de comandos.
 
 Podemos instalar nuevos paquetes, que se copiarán dentro de nuestro directorio, sin afectar a la instalación python del sistema.
 
