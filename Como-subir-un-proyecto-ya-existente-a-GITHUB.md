@@ -26,19 +26,19 @@ A menudo nos encontramos que hemos estando trabajando en una prueba de concepto,
 
     `git config user.email "MiEmail"`
   
-  * Confirmamos laos cambios que no habíamos confirmado antes.
+  * Confirmamos los cambios que no habíamos confirmado antes.
 
     `git commit -m "Commit inicial"`
   
-  * Añadimos la referencia a nuestro proyecto remoto de GitHub.
+  * Añadimos la referencia a nuestro proyecto remoto de GitHub y que identificaremos como **origin**.
 
     `git remote add origin https://github.com/MiUsuario/MiProyecto.git`
 
-  * Importamos a nuestro proyecto local los ficheros del proyecto remoto que no existen (licencia y readme).
+  * Importamos a nuestro proyecto local, los ficheros de la rama **master**, del proyecto remoto que no existen (licencia y readme).
 
     `git pull https://github.com/MiUsuario/MiProyecto.git master`
 
-  * Subimos todos los cambios pendientes al repositorio remoto.
+  * Subimos todos los cambios pendientes, a la rama **master** del repositorio remoto que hemos identificado como **origin**.
 
     `git push -u origin master`
 
