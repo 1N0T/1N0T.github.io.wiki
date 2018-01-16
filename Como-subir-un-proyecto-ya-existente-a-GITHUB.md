@@ -38,7 +38,7 @@ A menudo nos encontramos que hemos estando trabajando en una prueba de concepto,
 
     `git pull https://github.com/MiUsuario/MiProyecto.git master`
 
-  * Subimos todos los cambios pendientes, a la rama **master** del repositorio remoto que hemos identificado como **origin**.
+  * Subimos todos los cambios pendientes de la rama **master**, al repositorio remoto que hemos identificado como **origin**.
 
     `git push -u origin master`
 
