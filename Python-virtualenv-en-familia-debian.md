@@ -19,3 +19,20 @@ Podemos instalar nuevos paquetes, que se copiarán dentro de nuestro directorio,
 Para regresar a la situación normal, desactivaremos el entorno virtual con:
 
     deactivate 
+
+
+Si queremos crear un entorno virtual utilizando **python 3**
+
+    mkdir myproject
+    cd myproject
+    virtualenv -p python3 venv
+    source venv/bin/activate
+
+Ya podemos proceder a instalar los paquetes que nos interesen.
+
+    pip3 install jupyter
+
+Para desactivar el entorno virtual.
+
+    deactivate
+
