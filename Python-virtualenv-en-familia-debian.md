@@ -6,11 +6,12 @@ Para evitar el conflicto entre diferentes versiones de librerías necesarias par
 
 Para crear un entorno virtual separado, realizaremos lo siguiente:
 
-    virtualenv flaskCRUD
-    cd flaskCRUD
+    mkdir myproject
+    cd myproject
+    virtualenv venv
     source bin/activate
 
-A partir de este momento ya estamos en un entorno python aislado. Lo reconoceremos porque nos aparecerá, en nuestro caso, algo como **(flaskCRUD)** al principio del prompt de la línea de comandos.
+A partir de este momento ya estamos en un entorno python aislado. Lo reconoceremos porque nos aparecerá, en nuestro caso, algo como **(venv)** al principio del prompt de la línea de comandos.
 
 Podemos instalar nuevos paquetes, que se copiarán dentro de nuestro directorio, sin afectar a la instalación python del sistema.
 
@@ -36,3 +37,10 @@ Para desactivar el entorno virtual.
 
     deactivate
 
+En ambos casos, en lugar de:
+
+    source venv/bin/activate
+
+Podemos activar el entorno virtual con:
+
+    . venv/bin/activate
