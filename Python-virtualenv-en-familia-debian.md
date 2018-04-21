@@ -9,7 +9,7 @@ Para crear un entorno virtual separado, realizaremos lo siguiente:
     mkdir myproject
     cd myproject
     virtualenv venv
-    source bin/activate
+    source venv/bin/activate
 
 A partir de este momento ya estamos en un entorno python aislado. Lo reconoceremos porque nos aparecerá, en nuestro caso, algo como **(venv)** al principio del prompt de la línea de comandos.
 
