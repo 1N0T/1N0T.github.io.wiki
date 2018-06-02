@@ -2,7 +2,9 @@
 # Python virtualenv en familia debian.
 Para evitar el conflicto entre diferentes versiones de librerías necesarias para nuestros proyectos python, utilizaremos **virtualenv**. Para instalarlo, tenemos que seguir los siguientes pasos:
 
-    sudo -H pip install virtualenv
+```bash
+sudo -H pip install virtualenv
+```
 
 Para crear un entorno virtual separado, realizaremos lo siguiente:
 
